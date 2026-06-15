@@ -1,0 +1,11 @@
+{
+    "name": "Jeffreydevillecode.Myfirstpackage.Tests",
+    "references": [
+        "Jeffreydevillecode.Myfirstpackage"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": []
+}

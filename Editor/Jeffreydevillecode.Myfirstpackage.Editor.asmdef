@@ -1,0 +1,10 @@
+{
+    "name": "Jeffreydevillecode.Myfirstpackage.Editor",
+    "references": [
+      "Jeffreydevillecode.Myfirstpackage"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}

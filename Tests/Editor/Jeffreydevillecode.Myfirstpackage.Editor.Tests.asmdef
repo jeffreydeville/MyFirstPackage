@@ -1,0 +1,14 @@
+{
+    "name": "Jeffreydevillecode.Myfirstpackage.Editor.Tests",
+    "references": [
+        "Jeffreydevillecode.Myfirstpackage.Editor",
+        "Jeffreydevillecode.Myfirstpackage"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}
